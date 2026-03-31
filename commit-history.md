@@ -8,3 +8,4 @@
 - Commit 9 : structure incrementale du projet
 - Commit 10 : structure incrementale du projet
 - Commit 11 : structure incrementale du projet
+- Commit 12 : structure incrementale du projet
