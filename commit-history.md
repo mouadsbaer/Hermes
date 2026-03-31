@@ -3,3 +3,4 @@
 - Commit 4 : structure incrementale du projet
 - Commit 5 : structure incrementale du projet
 - Commit 6 : structure incrementale du projet
+- Commit 7 : structure incrementale du projet
