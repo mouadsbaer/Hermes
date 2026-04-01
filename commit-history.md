@@ -17,3 +17,4 @@
 - Commit 18 : structure incrementale du projet
 - Commit 19 : structure incrementale du projet
 - Commit 20 : structure incrementale du projet
+- Commit 21 : structure incrementale du projet
