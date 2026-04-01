@@ -15,3 +15,4 @@
 - Commit 16 : structure incrementale du projet
 - Commit 17 : structure incrementale du projet
 - Commit 18 : structure incrementale du projet
+- Commit 19 : structure incrementale du projet
