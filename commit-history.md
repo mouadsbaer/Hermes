@@ -22,3 +22,4 @@
 - Commit 23 : structure incrementale du projet
 - Commit 24 : structure incrementale du projet
 - Commit 25 : structure incrementale du projet
+- Commit 26 : structure incrementale du projet
