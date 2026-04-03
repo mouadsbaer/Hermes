@@ -26,3 +26,4 @@
 - Commit 27 : structure incrementale du projet
 - Commit 28 : structure incrementale du projet
 - Commit 29 : structure incrementale du projet
+- Commit 30 : structure incrementale du projet
