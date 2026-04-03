@@ -29,3 +29,4 @@
 - Commit 30 : structure incrementale du projet
 - Commit 31 : structure incrementale du projet
 - Commit 32 : structure incrementale du projet
+- Commit 33 : structure incrementale du projet
