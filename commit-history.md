@@ -35,3 +35,4 @@
 - Commit 36 : structure incrementale du projet
 - Commit 37 : structure incrementale du projet
 - Commit 38 : structure incrementale du projet
+- Commit 39 : structure incrementale du projet
