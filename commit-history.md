@@ -41,3 +41,4 @@
 - Commit 42 : structure incrementale du projet
 - Commit 43 : structure incrementale du projet
 - Commit 44 : structure incrementale du projet
+- Commit 45 : structure incrementale du projet
